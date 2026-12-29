@@ -178,8 +178,8 @@ The paper describes a **3-stage co-design optimisation**:
 
 | Stage | Paper | This Work |
 |-------|-------|-----------|
-| Stage 1: Actuator optimisation (ISSPG/ESSPG gear parameters) | ✓ | Not implemented |
-| Stage 2: CMA-ES co-design (gear ratios + link lengths + K,C,T) | ✓ | Parameters fixed manually |
-| Stage 3: Parametric CAD model generation | ✓ | Not implemented |
+| Stage 1: Actuator optimisation (ISSPG/ESSPG gear parameters) | Yes | Not implemented |
+| Stage 2: CMA-ES co-design (gear ratios + link lengths + K,C,T) | Yes | Parameters fixed manually |
+| Stage 3: Parametric CAD model generation | Yes | Not implemented |
 
 What **is** implemented: the core **control architecture** (Section II-B) which is the inner loop used by all three optimisation stages. This is sufficient to demonstrate the jumping behaviour in simulation.
